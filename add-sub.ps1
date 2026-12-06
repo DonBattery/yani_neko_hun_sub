@@ -14,9 +14,9 @@ $EnglishTitles = @(
     "Chainsmoker.Cat.S01E05.Episode.5.1080p.NF.WEB-DL.AAC2.0.H.264-Kitsune",
     "Chainsmoker.Cat.S01E06.Episode.6.1080p.NF.WEB-DL.AAC2.0.H.264-Kitsune",
     "Chainsmoker.Cat.S01E07.Episode.7.1080p.NF.WEB-DL.AAC2.0.H.264-Kitsune",
-    "Chainsmoker.Cat.S01E10.1080p.NF.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub",
     "Chainsmoker Cat S01E08 1080p NF WEB-DL AAC2 0 H 264-VARYG",
     "Chainsmoker Cat S01E09 1080p NF WEB-DL AAC2 0 H 264-VARYG",
+    "Chainsmoker.Cat.S01E10.1080p.NF.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub",
     "Chainsmoker.Cat.S01E11.1080p.NF.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub",
     "Chainsmoker.Cat.S01E12.1080p.NF.WEB-DL.AAC2.0.H.264-VARYG"
 )
